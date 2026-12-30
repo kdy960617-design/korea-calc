@@ -6,14 +6,21 @@
   var TAXI_LATE_FACTOR = 1.3; // 22:00–23:00 +20%, 23:00–02:00 +40%, 02:00–04:00 +20%
 
   var el = {};
+  var currentDest = "seoulstation";
   function $(id) { return document.getElementById(id); }
 
-  function readState() {
+  function initFromUrl() {
     var p = KC.params();
-    var pax = KC.clamp(KC.parseInt(p.get("pax"), 1), 1, 8);
-    var dest = DEST[p.get("dest")] ? p.get("dest") : "seoulstation";
-    var terminal = p.get("terminal") === "2" ? 2 : 1;
-    var time = ["day", "late", "night"].indexOf(p.get("time")) >= 0 ? p.get("time") : "day";
+    el.pax.value = KC.clamp(KC.parseInt(p.get("pax"), 1), 1, 8);
+    currentDest = DEST[p.get("dest")] ? p.get("dest") : "seoulstation";
+    el.terminal.value = p.get("terminal") === "2" ? "2" : "1";
+    el.arrivalTime.value = ["day", "late", "night"].indexOf(p.get("time")) >= 0 ? p.get("time") : "day";
+  }
+  function readState() {
+    var pax = KC.clamp(KC.parseInt(el.pax.value, 1), 1, 8);
+    var dest = DEST[currentDest] ? currentDest : "seoulstation";
+    var terminal = el.terminal.value === "2" ? 2 : 1;
+    var time = ["day", "late", "night"].indexOf(el.arrivalTime.value) >= 0 ? el.arrivalTime.value : "day";
     return { pax: pax, dest: dest, terminal: terminal, time: time };
   }
 
@@ -83,8 +90,7 @@
     return opts;
   }
 
-  function render(opts) {
-    opts = opts || {};
+  function render() {
     var s = readState();
     KC.writeParams({
       pax: s.pax === 1 ? "" : s.pax,
@@ -92,12 +98,12 @@
       terminal: s.terminal === 1 ? "" : "2",
       time: s.time === "day" ? "" : s.time
     });
-    if (!opts.fromInput) el.pax.value = s.pax;
-    el.terminal.value = String(s.terminal);
-    el.arrivalTime.value = s.time;
     document.querySelectorAll("[data-dest]").forEach(function (b) {
       b.classList.toggle("is-active", b.dataset.dest === s.dest);
       b.setAttribute("aria-pressed", b.dataset.dest === s.dest ? "true" : "false");
+    });
+    document.querySelectorAll("[data-pax]").forEach(function (b) {
+      b.classList.toggle("is-active", +b.dataset.pax === s.pax);
     });
 
     var d = DEST[s.dest];
@@ -132,8 +138,11 @@
     var maxTotal = Math.max.apply(null, list.filter(function (o) { return o.total; }).map(function (o) { return o.total; }).concat([1]));
     el.resCompare.innerHTML = list.map(function (o) {
       if (!o.available || o.total === null) {
+        var why = (o.key === "express" && !d.express)
+          ? o.note
+          : o.unavailable + (o.key === "express" && d.express ? " Last Express " + DATA.arex.lastExpress[s.terminal] + "." : "");
         return '<div class="option is-muted"><div class="option-head"><div class="option-name">' + o.name + ' <small>' + o.sub + '</small></div><div class="option-price">—</div></div>' +
-          '<p class="option-meta">' + (o.available ? o.note : o.unavailable + " " + (o.key === "express" && d.express ? "Last Express " + DATA.arex.lastExpress[s.terminal] + "." : "")) + '</p></div>';
+          '<p class="option-meta">' + why + '</p></div>';
       }
       var barPct = Math.max(4, Math.round(o.total / maxTotal * 100));
       var price = KC.fmtKRW(o.total) + '<small style="display:block;font-weight:500;color:var(--slate-500);font-size:12px;text-align:right">' + (o.key === "taxi" ? "≈ total · " : "") + KC.fmtKRW(o.perHead) + " / person</small>";
@@ -199,31 +208,27 @@
     el.resLabel = $("resLabel"); el.resBig = $("resBig"); el.resSub = $("resSub");
     el.resCompare = $("resCompare"); el.resLines = $("resLines"); el.resNotice = $("resNotice");
 
-    el.pax.addEventListener("input", function () { render({ fromInput: true }); });
-    el.pax.addEventListener("change", function () { render({ fromInput: true }); });
+    el.pax.addEventListener("input", render);
+    el.pax.addEventListener("change", render);
     el.terminal.addEventListener("change", render);
     el.arrivalTime.addEventListener("change", render);
     document.querySelectorAll("[data-pax]").forEach(function (b) {
       b.addEventListener("click", function () { el.pax.value = b.dataset.pax; render(); });
     });
     document.querySelectorAll("[data-dest]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        var p = new URLSearchParams(window.location.search);
-        p.set("dest", b.dataset.dest);
-        history.replaceState(null, "", window.location.pathname + "?" + p.toString() + window.location.hash);
-        render();
-      });
+      b.addEventListener("click", function () { currentDest = b.dataset.dest; render(); });
     });
     var reset = $("resetBtn");
     if (reset) reset.addEventListener("click", function () {
       try { history.replaceState(null, "", window.location.pathname); } catch (e) {}
-      el.pax.value = 1; el.terminal.value = "1"; el.arrivalTime.value = "day"; render();
+      el.pax.value = 1; el.terminal.value = "1"; el.arrivalTime.value = "day"; currentDest = "seoulstation"; render();
     });
-    document.addEventListener("kc:fx", function () { render({ fromInput: true }); });
+    document.addEventListener("kc:fx", render);
   }
 
   document.addEventListener("DOMContentLoaded", function () {
     bind();
+    initFromUrl();
     KC.initFx();
     render();
   });

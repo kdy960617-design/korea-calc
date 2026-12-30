@@ -32,22 +32,22 @@
     return { refund: refundBig, band: null, vat: vatBig, fee: vatBig - refundBig };
   }
 
-  function readState() {
+  function initFromUrl() {
     var p = KC.params();
-    var amount = KC.clamp(KC.parseInt(p.get("amount"), 100000), 0, 50000000);
+    el.amount.value = KC.clamp(KC.parseInt(p.get("amount"), 100000), 0, 50000000);
     var used = KC.clamp(KC.parseInt(p.get("used"), 0), 0, 50000000);
+    el.used.value = used ? used : "";
+  }
+  function readState() {
+    var amount = KC.clamp(KC.parseInt(el.amount.value, 0), 0, 50000000);
+    var used = KC.clamp(KC.parseInt(el.used.value, 0), 0, 50000000);
     return { amount: amount, used: used };
   }
 
   function render(opts) {
-    opts = opts || {};
     var s = readState();
     KC.writeParams({ amount: s.amount === 100000 ? "" : s.amount, used: s.used ? s.used : "" });
 
-    if (!opts.fromInput) {
-      el.amount.value = s.amount;
-      el.used.value = s.used || "";
-    }
     document.querySelectorAll("[data-amount]").forEach(function (b) {
       b.classList.toggle("is-active", +b.dataset.amount === s.amount);
     });
@@ -67,10 +67,10 @@
     // Verdict
     el.resLabel.textContent = "Estimated refund — one receipt, VAT included";
     if (amount < R.minReceipt) {
-      el.resBig.textContent = "No refund on this receipt";
+      el.resBig.textContent = amount === 0 ? "Enter a receipt total" : "No refund on this receipt";
       var gap = R.minReceipt - amount;
       el.resSub.textContent = amount === 0
-        ? "Enter a receipt total to see your refund."
+        ? "Type the amount printed at the bottom of one receipt (VAT included)."
         : "Single receipts under ₩15,000 earn nothing. Spend " + KC.fmtKRW(gap) + " more on one receipt to qualify.";
     } else {
       el.resBig.innerHTML = KC.fmtKRW(refund) + ' back <span class="accent">(' + rate.toFixed(1) + '%)</span>';
@@ -135,7 +135,7 @@
       notes.push('<div class="notice notice-warn">Two receipts of ' + KC.fmtKRW(amount) + " from the same shop cannot be added together. Only one receipt of ₩15,000 or more qualifies.</div>");
     }
     if (amount >= 1000000) {
-      notes.push('<div class="notice notice-info">General refunds: goods must leave Korea within 3 months, unopened and unused, with your passport and the tax-free form. The slip the refund counter prints is the final word.</div>");
+      notes.push('<div class="notice notice-info">General refunds: goods must leave Korea within 3 months, unopened and unused, with your passport and the tax-free form. The slip the refund counter prints is the final word.</div>');
     }
     el.resNotice.innerHTML = notes.join("");
 
@@ -190,6 +190,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     bind();
+    initFromUrl();
     KC.initFx();
     render();
   });

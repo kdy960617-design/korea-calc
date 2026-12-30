@@ -48,14 +48,23 @@
     return passes.map(function (p) { return p.days + "-day"; }).join(" + ") + " passes";
   }
 
-  function readState() {
+  function initFromUrl() {
     var p = KC.params();
-    var days = KC.clamp(KC.parseInt(p.get("days"), 4), 1, 30);
-    var rides = KC.clamp(KC.parseInt(p.get("rides"), 4), 1, 12);
-    var fareMode = FARE_MODES[p.get("fare")] ? p.get("fare") : "subway";
-    var legs = ["none", "arrival", "departure", "both"].indexOf(p.get("airport")) >= 0 ? p.get("airport") : "none";
-    var terminal = p.get("terminal") === "2" ? 2 : 1;
-    return { days: days, rides: rides, fareMode: fareMode, legs: legs, terminal: terminal };
+    el.days.value = KC.clamp(KC.parseInt(p.get("days"), 4), 1, 30);
+    el.rides.value = KC.clamp(KC.parseInt(p.get("rides"), 4), 1, 12);
+    el.fareMode.value = FARE_MODES[p.get("fare")] ? p.get("fare") : "subway";
+    el.legs.value = ["none", "arrival", "departure", "both"].indexOf(p.get("airport")) >= 0 ? p.get("airport") : "none";
+    el.terminal.value = p.get("terminal") === "2" ? "2" : "1";
+  }
+  function readState() {
+    var d = KC.parseInt(el.days.value, 4);
+    var r = KC.parseInt(el.rides.value, 4);
+    var fm = FARE_MODES[el.fareMode.value] ? el.fareMode.value : "subway";
+    var an = ["none", "arrival", "departure", "both"].indexOf(el.legs.value) >= 0 ? el.legs.value : "none";
+    return {
+      days: KC.clamp(d, 1, 30), rides: KC.clamp(r, 1, 12),
+      fareMode: fm, legs: an, terminal: el.terminal.value === "2" ? 2 : 1
+    };
   }
 
   function calculate(s) {
@@ -79,8 +88,7 @@
     };
   }
 
-  function render(opts) {
-    opts = opts || {};
+  function render() {
     var s = readState();
     KC.writeParams({
       days: s.days, rides: s.rides,
@@ -89,14 +97,6 @@
       terminal: (s.legs !== "none" && s.terminal === 2) ? "2" : ""
     });
 
-    // sync controls (leave text inputs alone while the user is typing in them)
-    if (!opts.fromInput) {
-      el.days.value = s.days;
-      el.rides.value = s.rides;
-    }
-    el.fareMode.value = s.fareMode;
-    el.legs.value = s.legs;
-    el.terminal.value = String(s.terminal);
     el.terminalWrap.classList.toggle("hidden", s.legs === "none");
     document.querySelectorAll("[data-days]").forEach(function (b) { b.classList.toggle("is-active", +b.dataset.days === s.days); });
     document.querySelectorAll("[data-rides]").forEach(function (b) { b.classList.toggle("is-active", +b.dataset.rides === s.rides); });
@@ -202,8 +202,8 @@
     el.passTableBody = $("passTableBody");
 
     ["input", "change"].forEach(function (evt) {
-      el.days.addEventListener(evt, function () { render({ fromInput: true }); });
-      el.rides.addEventListener(evt, function () { render({ fromInput: true }); });
+      el.days.addEventListener(evt, render);
+      el.rides.addEventListener(evt, render);
       el.fareMode.addEventListener(evt, render); el.legs.addEventListener(evt, render); el.terminal.addEventListener(evt, render);
     });
     document.querySelectorAll("[data-days]").forEach(function (b) {
@@ -223,6 +223,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     bind();
+    initFromUrl();
     KC.initFx();
     render();
   });
