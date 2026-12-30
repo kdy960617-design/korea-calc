@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul Climate Card vs T-money Calculator (2027 Fares) — KoreaCalc</title>
+<meta name="description" content="Find out if Seoul's Climate Card short-term pass (1/2/3/5/7-day) beats T-money for your trip. Enter days and rides per day for an instant break-even answer.">
+<link rel="canonical" href="https://kdy960617-design.github.io/korea-calc/climate-card-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KoreaCalc">
+<meta property="og:title" content="Seoul Climate Card vs T-money Calculator (2027 Fares)">
+<meta property="og:description" content="Enter your trip length and daily rides. See whether a Climate Card short-term pass saves money — and by how much.">
+<meta property="og:url" content="https://kdy960617-design.github.io/korea-calc/climate-card-calculator.html">
+<meta property="og:image" content="https://kdy960617-design.github.io/korea-calc/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Seoul Climate Card vs T-money Break-Even Calculator",
+      "url": "https://kdy960617-design.github.io/korea-calc/climate-card-calculator.html",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+      "description": "Compare Seoul's Climate Card short-term pass (1, 2, 3, 5, 7-day) against T-money fares using 2026–2027 prices."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How many rides a day make the Climate Card worth it?", "acceptedAnswer": {"@type": "Answer", "text": "At the ₩1,550 subway base fare, the 1-day pass breaks even at 3.3 rides, the 2-day at 2.6 rides a day, the 3-day at 2.2, the 5-day at 1.9 and the 7-day at 1.8. In practice, the 5- and 7-day passes pay off from 2 rides a day, and the 1-day pass from 4."}},
+        {"@type": "Question", "name": "Can I use the Climate Card from Incheon Airport?", "acceptedAnswer": {"@type": "Answer", "text": "You cannot board at Incheon Airport T1 or T2 with a Climate Card. Since October 1, 2026 you can ride from Seoul to the airport on the AREX all-stop and tap out at T1/T2. The AREX Express and airport limousine buses are not covered."}},
+        {"@type": "Question", "name": "Is there a 30-day Climate Card in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "No. The 30-day Climate Card stopped on October 1, 2026. Only the 1, 2, 3, 5 and 7-day short-term passes continue in 2027."}},
+        {"@type": "Question", "name": "Can I use the Climate Card on an iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with a physical card. Buy the ₩3,000 Climate Card at a ticket machine in subway stations on lines 1–8, register it on the T-money Card & Pay website, then charge it at station machines or by tapping it to your phone in the T-money app. The mobile Climate Card works only on Android 12 or newer."}},
+        {"@type": "Question", "name": "Does the Climate Card cover the AREX Express, GTX or Shinbundang Line?", "acceptedAnswer": {"@type": "Answer", "text": "No. The pass is not valid on the AREX Express, GTX, the Shinbundang Line, wide-area or airport buses, buses licensed outside Seoul, Ddareungi bikes or the Hangang Bus."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "KoreaCalc", "item": "https://kdy960617-design.github.io/korea-calc/"},
+        {"@type": "ListItem", "position": 2, "name": "Climate Card vs T-money Calculator", "item": "https://kdy960617-design.github.io/korea-calc/climate-card-calculator.html"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="KoreaCalc home">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-name">Korea<span>Calc</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="climate-card-calculator.html" aria-current="page">Climate Card</a>
+      <a href="tax-refund-calculator.html">Tax Refund</a>
+      <a href="incheon-airport-calculator.html">Airport → Seoul</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">KoreaCalc</a> / Climate Card vs T-money</nav>
+      <h1>Climate Card vs T-money Calculator</h1>
+      <p class="lead">Enter your trip length and how often you plan to ride. We'll tell you whether a Seoul Climate Card short-term pass saves money over T-money — and by how much.</p>
+      <div class="meta-row">
+        <span class="pill pill-live">Verified Dec 30, 2026</span>
+        <span class="pill">Short-term passes · 1 / 2 / 3 / 5 / 7-day</span>
+        <span class="pill">Subway ₩1,550 · Bus ₩1,500</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="calc-layout">
+        <div class="panel calc-form">
+          <h2 class="mt-0">Your trip</h2>
+
+          <div class="field">
+            <label for="days">Length of stay (days)</label>
+            <input type="number" id="days" min="1" max="30" step="1" value="4" inputmode="numeric">
+            <div class="chips" role="group" aria-label="Preset trip lengths">
+              <button type="button" class="chip" data-days="1">1 day</button>
+              <button type="button" class="chip" data-days="2">2 days</button>
+              <button type="button" class="chip" data-days="3">3 days</button>
+              <button type="button" class="chip" data-days="5">5 days</button>
+              <button type="button" class="chip" data-days="7">7 days</button>
+            </div>
+            <p class="hint">Up to 30 days. Stays over 7 days are covered by stacking short-term passes (the 30-day pass ended in October 2026).</p>
+          </div>
+
+          <div class="field">
+            <label for="rides">Planned rides per day</label>
+            <input type="number" id="rides" min="1" max="12" step="1" value="4" inputmode="numeric">
+            <div class="chips" role="group" aria-label="Preset rides per day">
+              <button type="button" class="chip" data-rides="2">2</button>
+              <button type="button" class="chip" data-rides="3">3</button>
+              <button type="button" class="chip" data-rides="4">4</button>
+              <button type="button" class="chip" data-rides="5">5</button>
+              <button type="button" class="chip" data-rides="6">6</button>
+            </div>
+            <p class="hint">Count paid journeys: a subway or bus boarding. A transfer within 30 minutes (60 minutes at night) is free on T-money and counts as the same journey.</p>
+          </div>
+
+          <div class="field">
+            <label for="fareMode">Typical fare per ride (T-money)</label>
+            <select id="fareMode">
+              <option value="subway">Subway — ₩1,550 (first 10 km)</option>
+              <option value="bus">City bus — ₩1,500</option>
+              <option value="mix">Mix of subway and bus — ₩1,525</option>
+            </select>
+            <p class="hint">Seoul subway base fare is ₩1,550; trunk and branch buses are ₩1,500. Most central trips stay inside 10 km.</p>
+          </div>
+
+          <div class="field">
+            <label for="airportLegs">Airport transfer</label>
+            <select id="airportLegs">
+              <option value="none">No airport leg</option>
+              <option value="arrival">Arrival only — ICN → Seoul (AREX all-stop)</option>
+              <option value="departure">Departure only — Seoul → ICN (AREX all-stop)</option>
+              <option value="both">Both ways (AREX all-stop)</option>
+            </select>
+            <p class="hint">Climate Card cannot be used to board at Incheon Airport, but since Oct 1, 2026 it covers Seoul → ICN on the AREX all-stop.</p>
+          </div>
+
+          <div class="field hidden" id="terminalWrap">
+            <label for="terminal">Airport terminal</label>
+            <select id="terminal">
+              <option value="1">Terminal 1 — all-stop ₩4,750</option>
+              <option value="2">Terminal 2 — all-stop ₩5,350</option>
+            </select>
+          </div>
+
+          <div class="share-row">
+            <button type="button" class="btn btn-secondary btn-sm" data-copy-link>Copy link to this result</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="resetBtn">Reset</button>
+          </div>
+        </div>
+
+        <aside class="result" aria-live="polite">
+          <div class="result-top">
+            <div class="result-label" id="resLabel">Verdict</div>
+            <p class="result-big" id="resBig">—</p>
+            <p class="result-sub" id="resSub"></p>
+          </div>
+          <div class="result-body">
+            <div id="resCompare"></div>
+            <div id="resLines" class="mt-2"></div>
+            <div id="resNotice"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">2027 prices</span>
+        <h2>Climate Card short-term passes</h2>
+        <p>Published by the Seoul Metropolitan Government (page updated December 15, 2026). Passes are unchanged for 2027.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead>
+            <tr><th>Pass</th><th class="num">Price</th><th class="num">Per day</th><th class="num">Break-even (subway ₩1,550)</th></tr>
+          </thead>
+          <tbody id="passTableBody">
+            <tr><td>1-day pass</td><td class="num">₩5,000</td><td class="num">₩5,000</td><td class="num">3.2 rides/day</td></tr>
+            <tr><td>2-day pass</td><td class="num">₩8,000</td><td class="num">₩4,000</td><td class="num">2.6 rides/day</td></tr>
+            <tr><td>3-day pass</td><td class="num">₩10,000</td><td class="num">₩3,333</td><td class="num">2.2 rides/day</td></tr>
+            <tr><td>5-day pass</td><td class="num">₩15,000</td><td class="num">₩3,000</td><td class="num">1.9 rides/day</td></tr>
+            <tr><td>7-day pass</td><td class="num">₩20,000</td><td class="num">₩2,857</td><td class="num">1.8 rides/day</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Break-even = pass price ÷ (days × ₩1,550). A physical card costs ₩3,000 extra; the mobile card (Android 12+) is free. A pass starts on the day you charge it, from the first train (04:00) to the last train — normally 04:00 the next day. You cannot charge it in advance.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Coverage</span>
+        <h2>What the Climate Card covers — and what it doesn't</h2>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Covered</h3>
+          <ul class="check-list">
+            <li>Seoul subway stations (lines 1–9, Gyeongui–Jungang, etc. within Seoul)</li>
+            <li>Seoul-licensed trunk, branch, village, circulation and night (owl) buses — even outside Seoul city limits</li>
+            <li>AREX all-stop from Seoul to Incheon Airport T1/T2 (alighting only, since Oct 1, 2026)</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Not covered</h3>
+          <ul class="check-list cross-list">
+            <li>AREX Express, airport limousine buses and wide-area buses</li>
+            <li>GTX and the Shinbundang Line</li>
+            <li>Subway stations outside Seoul (you pay the fare at the exit)</li>
+            <li>Buses licensed outside Seoul, taxis, Ddareungi bikes, Hangang Bus</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>How this calculator compares the two cards</h2>
+      </div>
+      <div class="panel prose">
+        <ul>
+          <li><strong>T-money total</strong> = days × rides per day × fare per ride, plus any airport legs selected. It assumes you tap in and out and use free transfers within 30 minutes.</li>
+          <li><strong>Climate Card total</strong> = the cheapest combination of short-term passes that covers your whole stay (it can be one pass or several stacked back-to-back), plus the arrival leg from Incheon Airport, which the pass cannot cover.</li>
+          <li><strong>Not included:</strong> the ₩3,000 price of a physical card (both T-money and Climate Card charge this; Android users can issue a mobile card in the T-money app for free), distance add-ons beyond 10 km on the subway (₩100 per 5 km), and single-journey ticket surcharges.</li>
+          <li><strong>Assumption:</strong> you start the pass on day one and use it every day of your stay, and a departure flight from Seoul is on the last covered day.</li>
+        </ul>
+        <h3>Quick rules of thumb</h3>
+        <ul>
+          <li>Staying <strong>1 day</strong>: the pass needs <strong>4 rides</strong> to beat T-money.</li>
+          <li>Staying <strong>2–3 days</strong>: it needs about <strong>3 rides a day</strong>.</li>
+          <li>Staying <strong>5–7 days</strong>: it needs only <strong>2 rides a day</strong> — the sweet spot for most visitors.</li>
+          <li>Staying <strong>more than 7 days</strong>: there is no 30-day pass any more, so you stack 7-day passes (₩20,000 each) and the break-even stays at 2 rides a day.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Climate Card questions</h2>
+      </div>
+      <div class="panel faq">
+        <details open>
+          <summary>How many rides a day make the Climate Card worth it?</summary>
+          <p>At the ₩1,550 subway base fare, the 1-day pass breaks even at about 3.2 rides, the 2-day at 2.6 rides a day, the 3-day at 2.2, the 5-day at 1.9 and the 7-day at 1.8. In practice: the 5- and 7-day passes pay off from <strong>2 rides a day</strong>, and the 1-day pass from <strong>4 rides</strong>. If you ride buses (₩1,500) the break-even is a little higher.</p>
+        </details>
+        <details>
+          <summary>Can I use the Climate Card from Incheon Airport?</summary>
+          <p>You <strong>cannot board</strong> at Incheon Airport T1 or T2 with a Climate Card. Since October 1, 2026, you can ride <strong>from Seoul to the airport</strong> on the AREX all-stop and tap out at T1/T2 — but not the other way around. The AREX Express and airport limousine buses are never covered. For the trip into Seoul, buy a T-money card or a single-journey ticket (₩4,750–5,350).</p>
+        </details>
+        <details>
+          <summary>Is there a 30-day Climate Card in 2027?</summary>
+          <p>No. Seoul stopped charging the 30-day pass on August 31, 2026, and it stopped working on October 1, 2026. Seoul residents moved to the K-Pass-based Climate Card Pass, which requires a Korean resident registration and is not aimed at visitors. The 1, 2, 3, 5 and 7-day short-term passes continue in 2027.</p>
+        </details>
+        <details>
+          <summary>Can I use the Climate Card on an iPhone?</summary>
+          <p>Yes — with a <strong>physical card</strong>. Buy it for ₩3,000 at a ticket machine in a subway station on lines 1–8, register the card on the T-money Card &amp; Pay website (required for refunds), then charge it at station machines or by tapping the card to your phone in the T-money app. The mobile Climate Card works only on Android 12 or newer, through the T-money app or Samsung Wallet.</p>
+        </details>
+        <details>
+          <summary>Does the Climate Card cover the AREX Express, GTX or Shinbundang Line?</summary>
+          <p>No. The pass is not valid on the AREX Express, GTX, the Shinbundang Line, wide-area or airport buses, buses licensed outside Seoul, Ddareungi bikes or the Hangang Bus.</p>
+        </details>
+        <details>
+          <summary>What if I use it less than planned — can I get a refund?</summary>
+          <p>You can request a refund only <strong>within the pass validity period</strong>: refund = amount charged − actual transit used − a ₩500 fee. After the pass expires there is no refund. Foreign visitors without a Korean bank account have to visit a T-money office for a cash refund.</p>
+        </details>
+        <details>
+          <summary>Can I cover 4 or 6 days with one pass?</summary>
+          <p>Not directly, but the calculator finds the cheapest cover. For 4 days, a 5-day pass (₩15,000) costs the same as a 3-day + 1-day combination and is simpler. For 6 days, a 7-day pass (₩20,000) costs the same as 5 + 1 and gives you an extra day.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Sources</span>
+        <h2>Where these figures come from</h2>
+      </div>
+      <div class="panel">
+        <ul class="source-list">
+          <li>Seoul Metropolitan Government — <a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener" target="_blank">Climate Card (short-term pass) overview</a>, updated December 15, 2026: pass prices, coverage, card types, refund rules.</li>
+          <li>Seoul Metropolitan Government — <a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop" rel="noopener" target="_blank">Climate Card (30-day) end-of-service FAQ</a>: 30-day pass ended October 1, 2026; short-term passes continue.</li>
+          <li>Seoul price information — <a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021" rel="noopener" target="_blank">subway fares</a> (₩1,550 base since June 28, 2025) and <a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200022" rel="noopener" target="_blank">bus fares</a> (₩1,500).</li>
+          <li>AREX — <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">all-stop fare table</a>: Incheon Airport T1 → Seoul Station ₩4,750; T2 → Seoul Station ₩5,350.</li>
+          <li>Seoul city officials at a November 2026 council audit said a further fare rise could come around summer 2027 — not confirmed.</li>
+        </ul>
+        <p class="muted mb-0" data-fx-note>Reference rates: ₩1,000 ≈ $0.75 · ¥122 · €0.71</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Next: check the other costs</h2></div>
+      <div class="related">
+        <a href="tax-refund-calculator.html"><span class="tool-tag">Shopping</span><strong>Korea Tax Refund Calculator →</strong><span>Type a receipt total and see exactly what you get back.</span></a>
+        <a href="incheon-airport-calculator.html"><span class="tool-tag">Airport transfer</span><strong>Incheon Airport → Seoul Calculator →</strong><span>AREX Express, all-stop, bus and taxi, compared side by side.</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-light"><span class="brand-mark" aria-hidden="true">₩</span><span class="brand-name">Korea<span>Calc</span></span></div>
+      <p>Free calculators for South Korea travel costs. Official 2026–2027 fares, verified December 30, 2026.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="climate-card-calculator.html">Climate Card vs T-money</a></li>
+        <li><a href="tax-refund-calculator.html">Korea tax refund</a></li>
+        <li><a href="incheon-airport-calculator.html">Incheon Airport → Seoul</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="about.html">About &amp; method</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>KoreaCalc is an independent tool. Not affiliated with the Seoul Metropolitan Government, AREX, Incheon Airport, Korea Customs Service or Global Tax Free. Figures are estimates — check official prices before you travel.</p>
+    <p>Last verified: December 30, 2026</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/climate.js"></script>
+</body>
+</html>

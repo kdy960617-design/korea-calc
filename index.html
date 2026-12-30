@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KoreaCalc — Seoul Transit, Tax Refund &amp; Airport Cost Calculators (2027)</title>
+<meta name="description" content="Free calculators for South Korea travel costs: Climate Card vs T-money, Korea tax refund by receipt total, and Incheon Airport to Seoul fares. Verified December 2026 fares.">
+<link rel="canonical" href="https://kdy960617-design.github.io/korea-calc/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KoreaCalc">
+<meta property="og:title" content="KoreaCalc — Korea travel costs, calculated">
+<meta property="og:description" content="Three free calculators built on official 2026–2027 Korean fares: Climate Card vs T-money, tax refund, and Incheon Airport to Seoul.">
+<meta property="og:url" content="https://kdy960617-design.github.io/korea-calc/">
+<meta property="og:image" content="https://kdy960617-design.github.io/korea-calc/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://kdy960617-design.github.io/korea-calc/#website",
+      "url": "https://kdy960617-design.github.io/korea-calc/",
+      "name": "KoreaCalc",
+      "description": "Free calculators for South Korea travel costs, built on official 2026–2027 fares.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ItemList",
+      "name": "KoreaCalc calculators",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Seoul Climate Card vs T-money Break-Even Calculator", "url": "https://kdy960617-design.github.io/korea-calc/climate-card-calculator.html"},
+        {"@type": "ListItem", "position": 2, "name": "Korea Tax Refund Calculator", "url": "https://kdy960617-design.github.io/korea-calc/tax-refund-calculator.html"},
+        {"@type": "ListItem", "position": 3, "name": "Incheon Airport to Seoul Cost & Time Calculator", "url": "https://kdy960617-design.github.io/korea-calc/incheon-airport-calculator.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Is the 30-day Seoul Climate Card still available?", "acceptedAnswer": {"@type": "Answer", "text": "No. The 30-day Climate Card ended on October 1, 2026. The 1, 2, 3, 5 and 7-day short-term passes continue to run in 2027."}},
+        {"@type": "Question", "name": "Are Seoul subway and bus fares changing in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 30, 2026, the Seoul subway base fare is ₩1,550 and city buses cost ₩1,500. Seoul officials said in November 2026 that an increase could come around summer 2027, but nothing has been confirmed."}},
+        {"@type": "Question", "name": "How often does KoreaCalc update its figures?", "acceptedAnswer": {"@type": "Answer", "text": "Every fare and rule is checked against official sources before publishing. The current data was verified on December 30, 2026, and each calculator page lists its sources."}},
+        {"@type": "Question", "name": "Is KoreaCalc free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All three calculators are free, run in your browser, and need no sign-up. The site is supported by advertising."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="KoreaCalc home">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-name">Korea<span>Calc</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="climate-card-calculator.html">Climate Card</a>
+      <a href="tax-refund-calculator.html">Tax Refund</a>
+      <a href="incheon-airport-calculator.html">Airport → Seoul</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">Updated December 30, 2026 · 2027 fares inside</span>
+      <h1>Korea travel costs, calculated.</h1>
+      <p class="lead">Three free calculators built on official 2026–2027 Korean fares, for the money questions every visitor asks: Is the Climate Card worth it? How much tax refund will I get? Train, bus or taxi from Incheon Airport?</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="climate-card-calculator.html">Climate Card vs T-money</a>
+        <a class="btn btn-ghost" href="tax-refund-calculator.html">Tax refund</a>
+        <a class="btn btn-ghost" href="incheon-airport-calculator.html">ICN → Seoul</a>
+      </div>
+      <div class="hero-facts">
+        <div><strong>₩1,550</strong>Seoul subway base fare</div>
+        <div><strong>₩1,500</strong>City bus fare</div>
+        <div><strong>₩15,000</strong>Tax refund minimum per receipt</div>
+        <div><strong>₩4,750</strong>AREX all-stop, ICN T1 → Seoul Stn</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Calculators</span>
+        <h2>Pick the number you need</h2>
+        <p>No sign-up, no app. Type your trip details and get an answer immediately — with the official fare it is based on.</p>
+      </div>
+      <div class="tool-grid">
+        <a class="tool-card" href="climate-card-calculator.html">
+          <span class="tool-tag">Seoul transit</span>
+          <h3>Climate Card vs T-money Calculator</h3>
+          <p>Enter your stay length, daily rides and airport legs to see which card costs less — and the rides-per-day break-even.</p>
+          <div class="tool-fact"><strong>1-day ₩5,000 · 7-day ₩20,000</strong><br>Short-term passes still running in 2027</div>
+          <span class="tool-go">Open calculator →</span>
+        </a>
+        <a class="tool-card" href="tax-refund-calculator.html">
+          <span class="tool-tag">Shopping</span>
+          <h3>Korea Tax Refund Calculator</h3>
+          <p>Type one receipt total (VAT included) to get the exact Global Tax Free refund, the effective discount, and where you can claim it.</p>
+          <div class="tool-fact"><strong>₩100,000 → ₩7,000 back</strong><br>80-band official table, instant vs airport refund</div>
+          <span class="tool-go">Open calculator →</span>
+        </a>
+        <a class="tool-card" href="incheon-airport-calculator.html">
+          <span class="tool-tag">Airport transfer</span>
+          <h3>Incheon Airport to Seoul Cost &amp; Time</h3>
+          <p>Compare the AREX Express, AREX all-stop, airport bus and taxi to Seoul Station, Myeongdong, Hongdae or Gangnam — total and per person.</p>
+          <div class="tool-fact"><strong>All-stop ₩4,750 · Express ₩13,000</strong><br>Last trains, night buses and taxi estimates included</div>
+          <span class="tool-go">Open calculator →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What changed</span>
+        <h2>Four updates most Korea guides still get wrong</h2>
+        <p>Prices and rules that changed in 2026 — or are about to change in 2027.</p>
+      </div>
+      <div class="update-grid">
+        <div class="update-item">
+          <h3>1. The 30-day Climate Card is gone</h3>
+          <p>Seoul stopped selling the 30-day pass on <strong>September 1, 2026</strong> and it stopped working on <strong>October 1, 2026</strong>; city residents moved to the K-Pass-based Climate Card Pass. Visitors still have the <strong>1, 2, 3, 5 and 7-day</strong> passes, unchanged for 2027.</p>
+        </div>
+        <div class="update-item">
+          <h3>2. The Climate Card now reaches Incheon Airport — one way</h3>
+          <p>Since <strong>October 1, 2026</strong>, you can ride from Seoul to Incheon Airport T1/T2 on the AREX all-stop with a Climate Card. You <strong>cannot board at the airport</strong> with it, and the AREX Express is never covered.</p>
+        </div>
+        <div class="update-item">
+          <h3>3. Seoul fares are still ₩1,550 / ₩1,500</h3>
+          <p>Subway base fare has been <strong>₩1,550</strong> since June 2025 and city buses <strong>₩1,500</strong> since August 2023. A further increase was floated for <strong>summer 2027</strong>, but it is not confirmed as of December 2026.</p>
+        </div>
+        <div class="update-item">
+          <h3>4. Tax refund rules are unchanged — and still not 10%</h3>
+          <p>Minimum <strong>₩15,000</strong> per receipt; instant refund under <strong>₩1,000,000</strong> per receipt and <strong>₩5,000,000</strong> per trip. The VAT inside a price is <strong>1/11 (9.09%)</strong>, and after the operator fee you get about 5–8% back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Quick reference</span>
+        <h2>Seoul fares at a glance</h2>
+        <p>Tap a calculator for the full breakdown. All figures verified December 30, 2026.</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Seoul public transport</h3>
+          <div class="table-wrap">
+            <table class="data compact">
+              <thead><tr><th>Type</th><th class="num">Adult fare</th></tr></thead>
+              <tbody>
+                <tr><td>Subway (T-money, first 10 km)</td><td class="num">₩1,550</td></tr>
+                <tr><td>Subway single-journey ticket</td><td class="num">₩1,650 + ₩500 deposit</td></tr>
+                <tr><td>City bus (trunk / branch)</td><td class="num">₩1,500</td></tr>
+                <tr><td>Village bus</td><td class="num">₩1,200</td></tr>
+                <tr><td>Wide-area bus</td><td class="num">₩3,000</td></tr>
+                <tr><td>Night bus (owl)</td><td class="num">₩2,500</td></tr>
+                <tr><td>Climate Card 1 / 2 / 3 / 5 / 7-day</td><td class="num">₩5,000 / 8,000 / 10,000 / 15,000 / 20,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">Transfers between subway and bus are free within 30 minutes (60 minutes from 21:00 to 07:00), up to 4 transfers.</p>
+        </div>
+        <div class="panel">
+          <h3>Incheon Airport → Seoul</h3>
+          <div class="table-wrap">
+            <table class="data compact">
+              <thead><tr><th>Option</th><th class="num">Adult fare</th><th class="num">Time</th></tr></thead>
+              <tbody>
+                <tr><td>AREX Express (non-stop)</td><td class="num">₩13,000</td><td class="num">43–51 min</td></tr>
+                <tr><td>AREX All-Stop (T1 → Seoul Stn)</td><td class="num">₩4,750</td><td class="num">59 min</td></tr>
+                <tr><td>Airport limousine bus</td><td class="num">₩17,000–18,000</td><td class="num">60–90 min</td></tr>
+                <tr><td>Taxi (incl. ₩3,200 toll)</td><td class="num">₩48,000–80,000</td><td class="num">50–90 min</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">Last trains from T1: Express 22:48, all-stop 23:38. Late-night N buses run until about 04:50.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2>Where the numbers come from</h2>
+        <p>KoreaCalc only publishes figures that can be traced to an official source. No made-up averages, no outdated 2024 fares.</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Official sources</h3>
+          <ul class="source-list">
+            <li><a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener" target="_blank">Seoul Metropolitan Government — Climate Card short-term pass</a> (updated Dec 15, 2026)</li>
+            <li><a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021" rel="noopener" target="_blank">Seoul price information — subway fares</a> · <a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200022" rel="noopener" target="_blank">bus fares</a></li>
+            <li><a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener" target="_blank">AREX — Express train fares &amp; times</a> · <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">all-stop fare table</a></li>
+            <li><a href="https://www.airportlimousine.co.kr/" rel="noopener" target="_blank">Airport Limousine — routes &amp; fares</a></li>
+            <li><a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=489&amp;vcontsId=248765" rel="noopener" target="_blank">VisitKorea — Tax refund guide</a> · <a href="https://merchant.gtfetrs.com/serviceGuide/refund_table" rel="noopener" target="_blank">Global Tax Free refund table</a></li>
+            <li><a href="https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/" rel="noopener" target="_blank">Seoul Metropolitan Government — taxi fares</a></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>How to read the results</h3>
+          <ul>
+            <li><strong>Estimates, not quotes.</strong> Taxi fares depend on traffic and route; the meter is the final word.</li>
+            <li><strong>Adults only.</strong> Children (6–12) pay about half on trains; under 6 ride free.</li>
+            <li><strong>Currency conversion</strong> uses reference rates and is for comparison only. Your card's rate will differ.</li>
+            <li><strong>Fares change.</strong> Every page shows the day it was last verified. Check official sources before a big purchase or a long stay.</li>
+          </ul>
+          <p class="muted mb-0" data-fx-note>Reference rates: ₩1,000 ≈ $0.75 · ¥122 · €0.71</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div class="panel faq">
+        <details open>
+          <summary>Is the 30-day Seoul Climate Card still available?</summary>
+          <p>No. The 30-day Climate Card ended on October 1, 2026. The 1, 2, 3, 5 and 7-day short-term passes continue to run in 2027.</p>
+        </details>
+        <details>
+          <summary>Are Seoul subway and bus fares changing in 2027?</summary>
+          <p>As of December 30, 2026, the Seoul subway base fare is ₩1,550 and city buses cost ₩1,500. Seoul officials said in November 2026 that an increase could come around summer 2027, but nothing has been confirmed.</p>
+        </details>
+        <details>
+          <summary>How often does KoreaCalc update its figures?</summary>
+          <p>Every fare and rule is checked against official sources before publishing. The current data was verified on December 30, 2026, and each calculator page lists its sources.</p>
+        </details>
+        <details>
+          <summary>Is KoreaCalc free?</summary>
+          <p>Yes. All three calculators are free, run in your browser, and need no sign-up. The site is supported by advertising.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-light"><span class="brand-mark" aria-hidden="true">₩</span><span class="brand-name">Korea<span>Calc</span></span></div>
+      <p>Free calculators for South Korea travel costs. Official 2026–2027 fares, verified December 30, 2026.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="climate-card-calculator.html">Climate Card vs T-money</a></li>
+        <li><a href="tax-refund-calculator.html">Korea tax refund</a></li>
+        <li><a href="incheon-airport-calculator.html">Incheon Airport → Seoul</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="about.html">About &amp; method</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>KoreaCalc is an independent tool. Not affiliated with the Seoul Metropolitan Government, AREX, Incheon Airport, Korea Customs Service or Global Tax Free. Figures are estimates — check official prices before you travel.</p>
+    <p>Last verified: December 30, 2026</p>
+  </div>
+</footer>
+</body>
+</html>

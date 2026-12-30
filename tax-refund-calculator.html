@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Tax Refund Calculator 2027 — Exact Refund by Receipt Total (KRW)</title>
+<meta name="description" content="Enter a receipt total to see your Korea VAT refund in KRW, USD, JPY and EUR, whether you can get it at the till or only at the airport, and the exact 2026 Global Tax Free bracket.">
+<link rel="canonical" href="https://kdy960617-design.github.io/korea-calc/tax-refund-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KoreaCalc">
+<meta property="og:title" content="Korea Tax Refund Calculator 2027 — Exact Refund by Receipt Total">
+<meta property="og:description" content="Type one receipt total (VAT included) and see your refund in KRW, USD, JPY and EUR — with the official 80-band table.">
+<meta property="og:url" content="https://kdy960617-design.github.io/korea-calc/tax-refund-calculator.html">
+<meta property="og:image" content="https://kdy960617-design.github.io/korea-calc/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Tax Refund Calculator",
+      "url": "https://kdy960617-design.github.io/korea-calc/tax-refund-calculator.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+      "description": "Calculate Korea's VAT refund on one receipt using the Global Tax Free 80-band refund table and 2026–2027 tax refund limits."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How much tax refund do I get on a ₩100,000 purchase in Korea?", "acceptedAnswer": {"@type": "Answer", "text": "₩7,000, or 7.0% of the receipt, using Global Tax Free's published table. The VAT inside a ₩100,000 price is ₩9,091 (price ÷ 11); the refund operator keeps the rest as its fee. Other operators may pay a few hundred won differently."}},
+        {"@type": "Question", "name": "Why is the refund not 10%?", "acceptedAnswer": {"@type": "Answer", "text": "Korean shelf prices already include 10% VAT, so the tax inside the price is 1/11 of it (9.09%). Refund operators then keep an approved fee of roughly 15–34% of that VAT, so what lands in your hand is about 5–8.2% of the receipt."}},
+        {"@type": "Question", "name": "What is the minimum purchase for a Korea tax refund?", "acceptedAnswer": {"@type": "Answer", "text": "₩15,000 per receipt, VAT included. The limit is per transaction: two receipts from the same shop cannot be added together."}},
+        {"@type": "Question", "name": "Can I get an instant refund on a ₩1,000,000 receipt?", "acceptedAnswer": {"@type": "Answer", "text": "No. Instant refund at the till applies only to a single receipt under ₩1,000,000 — exactly ₩1,000,000 does not qualify. Claim it at a downtown refund counter or the airport refund desk instead."}},
+        {"@type": "Question", "name": "What are the instant tax refund limits in Korea?", "acceptedAnswer": {"@type": "Answer", "text": "Under ₩1,000,000 per receipt, and ₩5,000,000 or less in total instant-refund purchases during your stay."}},
+        {"@type": "Question", "name": "Do I need a customs check at the airport?", "acceptedAnswer": {"@type": "Answer", "text": "If the refund is ₩75,000 or more (roughly receipts of ₩1,000,000 and up), you need customs confirmation of the goods before security. Goods must leave Korea within 3 months, unopened and unused."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "KoreaCalc", "item": "https://kdy960617-design.github.io/korea-calc/"},
+        {"@type": "ListItem", "position": 2, "name": "Korea Tax Refund Calculator", "item": "https://kdy960617-design.github.io/korea-calc/tax-refund-calculator.html"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="KoreaCalc home">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-name">Korea<span>Calc</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="climate-card-calculator.html">Climate Card</a>
+      <a href="tax-refund-calculator.html" aria-current="page">Tax Refund</a>
+      <a href="incheon-airport-calculator.html">Airport → Seoul</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">KoreaCalc</a> / Tax Refund Calculator</nav>
+      <h1>Korea Tax Refund Calculator</h1>
+      <p class="lead">Type the total on one receipt (VAT included). See exactly how much comes back, whether you can get it at the till or have to claim it at the airport — and the band it comes from.</p>
+      <div class="meta-row">
+        <span class="pill pill-live">Verified Dec 30, 2026</span>
+        <span class="pill">Global Tax Free 80-band table</span>
+        <span class="pill">Min ₩15,000 · Instant under ₩1,000,000</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="calc-layout">
+        <div class="panel calc-form">
+          <h2 class="mt-0">Your receipt</h2>
+
+          <div class="field">
+            <label for="amount">Receipt total (KRW, VAT included)</label>
+            <div class="input-row">
+              <span class="input-prefix" aria-hidden="true">₩</span>
+              <input type="number" id="amount" min="0" max="50000000" step="100" value="100000" inputmode="numeric">
+            </div>
+            <div class="chips" role="group" aria-label="Preset receipt totals">
+              <button type="button" class="chip" data-amount="30000">30,000</button>
+              <button type="button" class="chip" data-amount="50000">50,000</button>
+              <button type="button" class="chip" data-amount="100000">100,000</button>
+              <button type="button" class="chip" data-amount="300000">300,000</button>
+              <button type="button" class="chip" data-amount="1000000">1,000,000</button>
+            </div>
+            <p class="hint">One receipt = one calculation. Korean prices already include VAT, so type the number printed at the bottom of the receipt.</p>
+          </div>
+
+          <div class="field">
+            <label for="used">Instant-refund purchases already made this trip <span class="muted">(optional)</span></label>
+            <div class="input-row">
+              <span class="input-prefix" aria-hidden="true">₩</span>
+              <input type="number" id="used" min="0" max="50000000" step="1000" value="" placeholder="0" inputmode="numeric">
+            </div>
+            <p class="hint">The total value of receipts you already took an <strong>instant</strong> refund on this trip. Korea caps instant refunds at ₩5,000,000 of purchases per trip.</p>
+          </div>
+
+          <div class="share-row">
+            <button type="button" class="btn btn-secondary btn-sm" data-copy-link>Copy link to this result</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="resetBtn">Reset</button>
+          </div>
+        </div>
+
+        <aside class="result" aria-live="polite">
+          <div class="result-top">
+            <div class="result-label" id="resLabel">Estimated refund</div>
+            <p class="result-big" id="resBig">—</p>
+            <p class="result-sub" id="resSub"></p>
+          </div>
+          <div class="result-body">
+            <div id="resRoutes"></div>
+            <div id="resLines" class="mt-2"></div>
+            <div id="resNotice"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Rules at a glance</span>
+        <h2>Korea tax refund limits (2026–2027)</h2>
+        <p>Unchanged since January 2024 and confirmed again for 2026–2027 by VisitKorea and the Korea Customs Service.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Rule</th><th>Limit</th><th>What it means for you</th></tr></thead>
+          <tbody>
+            <tr><td>Minimum per receipt</td><td><strong>₩15,000</strong></td><td>Single receipt, VAT included. Two receipts cannot be combined.</td></tr>
+            <tr><td>Instant refund — per receipt</td><td><strong>Under ₩1,000,000</strong></td><td>Deducted at the till when you show your passport. Exactly ₩1,000,000 does not qualify.</td></tr>
+            <tr><td>Instant refund — per trip</td><td><strong>₩5,000,000 or less</strong></td><td>Total value of instant-refund purchases across all shops during your stay.</td></tr>
+            <tr><td>Downtown refund counter</td><td><strong>Up to ₩6,000,000</strong> per receipt</td><td>Same day, before you fly; a credit card deposit may be held.</td></tr>
+            <tr><td>Airport refund desk</td><td><strong>No upper limit</strong></td><td>After customs confirms the goods.</td></tr>
+            <tr><td>Customs confirmation</td><td><strong>Refund ≥ ₩75,000</strong></td><td>Roughly receipts of ₩1,000,000+. Go to customs before security.</td></tr>
+            <tr><td>Deadline</td><td><strong>3 months</strong></td><td>Goods must leave Korea within 3 months, unopened and unused.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Sources: VisitKorea “Comprehensive Tax Refund Guide”; Korea Customs Service · Enforcement Rule of the Special Act for Foreign Tourists (in force January 2, 2026).</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">At the airport</span>
+        <h2>How to claim your refund before you fly</h2>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>If you paid full price (general refund)</h3>
+          <ol class="steps">
+            <li><strong>Shop:</strong> buy at a TAX FREE shop, show your passport and get the refund voucher (or the shop issues one automatically).</li>
+            <li><strong>Customs (before security):</strong> if your refund is ₩75,000 or more, show the goods, receipt, passport and voucher at the customs desk to get the export stamp.</li>
+            <li><strong>Refund desk or kiosk:</strong> present your passport, voucher and a credit card (needed for the deposit in some cases) — or use the self-service kiosk.</li>
+            <li><strong>Choose the refund method:</strong> cash at the counter, or refund to your card; some operators support Alipay/WeChat Pay.</li>
+            <li><strong>Fly:</strong> keep the goods unopened and unused in case of a check. You must leave Korea within 3 months of purchase.</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>Where you can get it</h3>
+          <ul>
+            <li><strong>Instant refund (즉시환급)</strong> — at the shop's till, pay the tax-free price. Under ₩1,000,000 per receipt, ≤ ₩5,000,000 per trip.</li>
+            <li><strong>Downtown counter (시내환급)</strong> — same day, before departure; up to ₩6,000,000 per receipt; a card deposit may be held until you show customs confirmation at the airport.</li>
+            <li><strong>Airport refund desk (공항환급)</strong> — on departure, after customs; no upper limit.</li>
+            <li><strong>Mailbox / mobile</strong> — drop the stamped voucher in the mailbox at the departure hall, or claim through the operator's app.</li>
+          </ul>
+          <div class="notice notice-info"><strong>Duty-free shops don't count.</strong> Goods bought at a duty-free shop are already tax-free, so there is no refund on them. Services (restaurants, massages, accommodation above 30 nights) and opened or used goods are not eligible either.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Common mistakes</span>
+        <h2>Five things that shrink your refund</h2>
+      </div>
+      <div class="grid-2">
+        <div class="panel prose">
+          <h3>1. Splitting one purchase into two receipts</h3>
+          <p>Two receipts of ₩12,000 cannot be combined to reach the ₩15,000 minimum. Ask the shop to put everything on one receipt.</p>
+          <h3>2. Expecting 10% back</h3>
+          <p>The VAT inside a Korean price is 1/11 of it (9.09%), and the refund operator keeps a fee. You get roughly 5–8.2% of the receipt.</p>
+          <h3>3. Assuming the rate rises smoothly</h3>
+          <p>The table is a staircase. At ₩29,999 you get ₩1,000; at ₩30,000 you get ₩2,000. At ₩99,999 you get ₩5,000; at ₩100,000 you get ₩7,000.</p>
+        </div>
+        <div class="panel prose">
+          <h3>4. Buying exactly ₩1,000,000</h3>
+          <p>The instant-refund rule says “under ₩1,000,000”. At exactly ₩1,000,000 you must use a general refund (downtown counter or airport).</p>
+          <h3>5. Opening the goods before you leave</h3>
+          <p>Used or opened items are not eligible. If your refund is ₩75,000 or more you must present the goods to customs before security.</p>
+          <h3>Other operators pay slightly differently</h3>
+          <p>Global Blue, Easy Tax Refund, CubeRefund and NICE publish their own tables and can differ by a few hundred to a couple of thousand won. The slip the counter prints is the final word.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Full table</span>
+        <h2>Global Tax Free refund table (all 80 bands)</h2>
+        <p>The exact amounts behind the calculator, as published by Global Tax Free on December 30, 2026. For receipts of ₩6,000,000 or more, the refund is 90% of the VAT, rounded down to ₩100.</p>
+      </div>
+      <details class="panel">
+        <summary style="cursor:pointer;font-weight:700;color:var(--navy);font-size:16px">Show the full 80-band table</summary>
+        <div class="table-wrap mt-2">
+          <table class="data">
+            <thead><tr><th class="num">Receipt total (VAT incl.)</th><th class="num">Refund</th><th class="num">Rate at band start</th></tr></thead>
+            <tbody id="bandTableBody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Source: Global Tax Free merchant refund table (merchant.gtfetrs.com). Amounts are per receipt, in KRW. Rounded rates are shown to one decimal.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Korea tax refund questions</h2>
+      </div>
+      <div class="panel faq">
+        <details open>
+          <summary>How much tax refund do I get on a ₩100,000 purchase?</summary>
+          <p><strong>₩7,000</strong>, or 7.0% of the receipt, using Global Tax Free's table. The VAT inside a ₩100,000 price is ₩9,091 (price ÷ 11); the refund operator keeps the remaining ₩2,091 as its fee. Other operators may pay a few hundred won differently.</p>
+        </details>
+        <details>
+          <summary>Why is the refund not 10%?</summary>
+          <p>Korean shelf prices already include 10% VAT, so the tax inside the price is <strong>1/11 of it (9.09%)</strong>. Refund operators then keep an approved fee of roughly 15–34% of that VAT. What lands in your hand is about <strong>5–8.2%</strong> of the receipt.</p>
+        </details>
+        <details>
+          <summary>What is the minimum purchase for a Korea tax refund?</summary>
+          <p><strong>₩15,000 per receipt</strong>, VAT included. The limit is per transaction — two receipts from the same shop cannot be added together — and the goods must leave Korea within 3 months, unopened and unused.</p>
+        </details>
+        <details>
+          <summary>Can I get an instant refund on a ₩1,000,000 receipt?</summary>
+          <p>No. Instant refund at the till applies only to a single receipt <strong>under ₩1,000,000</strong> — exactly ₩1,000,000 does not qualify. Claim it at a downtown refund counter or the airport refund desk instead.</p>
+        </details>
+        <details>
+          <summary>What are the instant refund limits?</summary>
+          <p><strong>Under ₩1,000,000 per receipt</strong> and <strong>₩5,000,000 or less in total instant-refund purchases</strong> per trip. Above that, use a general refund.</p>
+        </details>
+        <details>
+          <summary>Do I need a customs check at the airport?</summary>
+          <p>If your refund is <strong>₩75,000 or more</strong> (roughly receipts of ₩1,000,000 and up), yes — get customs confirmation of the goods before security. For smaller refunds, customs can still ask to see the goods, so keep them unopened and unused.</p>
+        </details>
+        <details>
+          <summary>Is Korea's tax refund available on food, hotels or services?</summary>
+          <p>No. The refund covers taxable goods such as clothing, cosmetics, bags, electronics and ginseng. Services (restaurant meals, massages), opened or used items, and duty-free shop purchases are not eligible. Accommodation has a separate limited scheme (up to 30 nights at designated hotels).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Sources</span>
+        <h2>Where these figures come from</h2>
+      </div>
+      <div class="panel">
+        <ul class="source-list">
+          <li>VisitKorea — <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=489&amp;vcontsId=248765" rel="noopener" target="_blank">Comprehensive Tax Refund Guide</a>: ₩15,000 minimum, instant refund under ₩1,000,000 / ₩5,000,000, downtown ₩6,000,000, 3-month deadline.</li>
+          <li>Global Tax Free — <a href="https://merchant.gtfetrs.com/serviceGuide/refund_table" rel="noopener" target="_blank">refund rate table (80 bands)</a>, checked December 30, 2026.</li>
+          <li>Korea Customs Service / Ministry of Economy and Finance — <a href="https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&amp;efYd=20260102&amp;lsiSeq=280877" rel="noopener" target="_blank">Special Act on VAT for Foreign Tourists (Presidential Decree No. 35947, in force Jan 2, 2026)</a>: instant-refund caps, ₩75,000 customs-check threshold.</li>
+          <li>Korea Customs Service press release (April 2026): instant refund = purchases under ₩1,000,000 per receipt and ₩5,000,000 or less in total per stay; downtown refund up to ₩6,000,000 per receipt; airport refund with no purchase cap.</li>
+        </ul>
+        <p class="muted mb-0" data-fx-note>Reference rates: ₩1,000 ≈ $0.75 · ¥122 · €0.71</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head"><h2>Next: check the other costs</h2></div>
+      <div class="related">
+        <a href="climate-card-calculator.html"><span class="tool-tag">Seoul transit</span><strong>Climate Card vs T-money Calculator →</strong><span>Will a short-term pass beat paying per ride?</span></a>
+        <a href="incheon-airport-calculator.html"><span class="tool-tag">Airport transfer</span><strong>Incheon Airport → Seoul Calculator →</strong><span>AREX Express, all-stop, bus and taxi, compared.</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-light"><span class="brand-mark" aria-hidden="true">₩</span><span class="brand-name">Korea<span>Calc</span></span></div>
+      <p>Free calculators for South Korea travel costs. Official 2026–2027 fares, verified December 30, 2026.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="climate-card-calculator.html">Climate Card vs T-money</a></li>
+        <li><a href="tax-refund-calculator.html">Korea tax refund</a></li>
+        <li><a href="incheon-airport-calculator.html">Incheon Airport → Seoul</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="about.html">About &amp; method</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>KoreaCalc is an independent tool. Not affiliated with the Seoul Metropolitan Government, AREX, Incheon Airport, Korea Customs Service or Global Tax Free. Figures are estimates — check official prices before you travel.</p>
+    <p>Last verified: December 30, 2026</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/tax.js"></script>
+</body>
+</html>

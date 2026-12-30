@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kdy960617-design.github.io/korea-calc/sitemap.xml
